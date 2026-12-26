@@ -2,7 +2,7 @@ import { useApp } from "../context/AppContext"
 import { t } from "../i18n"
 
 export default function Footer() {
-  const { lang, theme } = useApp()
+  const { lang } = useApp()
 
   return (
     <footer className="relative border-t border-zinc-800/40 px-6 py-14">
@@ -34,7 +34,7 @@ export default function Footer() {
             Releases
           </a>
           <a href="#privacy-policy" className="transition-colors duration-200 hover:text-violet-400">
-            Privacy Policy
+            {t("ppTitle", lang)}
           </a>
           <a href="https://apps.microsoft.com/detail/9N0MG9WF2LBG" target="_blank" rel="noopener noreferrer" className="transition-colors duration-200 hover:text-violet-400">
             Microsoft Store

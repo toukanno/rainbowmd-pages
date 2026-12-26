@@ -1,30 +1,59 @@
 <!DOCTYPE html>
+<!-- landing/src/i18n.js を修正し、landing で npm run privacy:sync を実行してください。 -->
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>プライバシーポリシー - RainbowMD</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Privacy Policy | RainbowMD</title>
 <style>
-  body { font-family: 'Hiragino Sans', sans-serif; max-width: 800px; margin: 60px auto; padding: 0 24px; color: #222; line-height: 1.9; }
-  h1 { font-size: 26px; margin-bottom: 8px; }
-  h2 { font-size: 17px; margin-top: 36px; border-left: 3px solid #555; padding-left: 10px; }
-  p { margin: 12px 0; color: #444; }
-  .date { color: #888; font-size: 14px; margin-bottom: 40px; }
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; color: #222; line-height: 1.8; }
+  article { padding: 28px 0; border-bottom: 1px solid #ccc; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.1rem; margin-top: 2em; border-left: 3px solid #555; padding-left: 10px; }
+  a { color: #4940a1; }
 </style>
 </head>
 <body>
-  <h1>プライバシーポリシー</h1>
-  <div class="date">最終更新日：2026年3月7日</div>
-  <p>RainbowMD（以下「本アプリ」）は、toukannoが開発・提供するMarkdownエディタアプリです。</p>
-  <h2>1. 個人情報の収集について</h2>
-  <p>本アプリは、ユーザーの個人情報を一切収集・保存・送信しません。</p>
-  <h2>2. インターネット接続について</h2>
-  <p>本アプリはオフラインで動作します。外部サーバーへのデータ送信は行いません。</p>
-  <h2>3. 分析・トラッキングについて</h2>
-  <p>本アプリは、いかなるユーザー追跡の仕組みも使用しません。</p>
-  <h2>4. ローカルデータについて</h2>
-  <p>アプリが保存する情報は、すべてユーザーのデバイス内にのみ保存されます。</p>
-  <h2>5. お問い合わせ</h2>
-  <p><a href="https://github.com/toukanno/rainbowmd-pages/issues">github.com/toukanno/rainbowmd-pages/issues</a></p>
+<nav><a href="#ja">日本語</a> · <a href="#en" lang="en">English</a></nav>
+<article id="ja" lang="ja">
+<h1>プライバシーポリシー</h1>
+<p>RainbowMD のデスクトップアプリと配布サイト</p>
+<p>toukanno が提供する RainbowMD では、利用する機能や開くページによって、情報の送信先が異なります。</p>
+<h2>1. アプリでの編集と保存</h2>
+<p>Markdown 文書は、利用者が指定した場所に保存します。クラウド同期フォルダーに保存した場合は、同期サービスがそのファイルを扱います。</p>
+<h2>2. アプリの AI アシスタント</h2>
+<p>外部 API を使って要約や翻訳などを依頼すると、指示や処理対象の文章が、設定した AI サービス（OpenAI、Anthropic など）に送信されます。</p>
+<p>送信前に内容を確認し、機密情報や個人情報は含めないでください。送信後のデータの取り扱いは、利用するサービスの規約と設定によって異なります。</p>
+<h2>3. 配布サイトを開いたときの通信</h2>
+<p>ページの配信時に、ホスティング事業者が IP アドレスやアクセス日時などを記録する場合があります。</p>
+<p>React 版の製品紹介ページは Google Fonts と Microsoft Store のバッジ用スクリプトを読み込みます。GitHub Pages のトップページは Shields.io のバッジ画像と、cdnjs の見出しリンク用スクリプトを読み込みます。リンクをクリックしなくても、ブラウザーから各配信元に IP アドレスやブラウザー情報などが伝わります。</p>
+<h2>4. 広告・アクセス解析と外部リンク</h2>
+<p>配布サイトの公開コードには、広告配信タグ、アフィリエイトリンク、専用のアクセス解析タグを設置していません。</p>
+<p>GitHub、Microsoft Store、Ko-fi などのリンク先では、各サービスのプライバシーポリシーに従って、アクセス情報や Cookie などが扱われます。</p>
+<h2>5. お問い合わせ</h2>
+<p>不具合の報告や機能のご要望は GitHub Issues にお寄せください。投稿は一般に公開されます。個人情報や API キー、非公開の文書は掲載しないでください。</p>
+<ul><li><a href="https://github.com/toukanno/rainbowmd-pages/issues">GitHub Issues</a></li><li><a href="https://github.com/toukanno/rainbowmd-pages">リポジトリ</a></li><li><a href="https://toukanno.github.io/rainbowmd-pages/">配布ページ</a></li></ul>
+<p>最終更新日 2026年12月26日</p>
+</article>
+<article id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p>RainbowMD desktop app and distribution website</p>
+<p>RainbowMD is provided by toukanno. Who receives information depends on which feature you use or page you visit.</p>
+<h2>1. Editing and saving in the app</h2>
+<p>You choose where to save your Markdown documents. If you save a file in a cloud-synced folder, the sync service handles that file.</p>
+<h2>2. AI assistant in the app</h2>
+<p>When you request a summary, translation or other task through an external API, the app sends your instructions and the text to be processed to the AI service you configured, such as OpenAI or Anthropic.</p>
+<p>Review the text first and leave out confidential or personal information. How the provider handles the submitted data depends on its terms and your settings.</p>
+<h2>3. When you visit the website</h2>
+<p>The hosting provider may log your IP address and the time of your visit when it serves a page.</p>
+<p>The React landing page in this repository loads Google Fonts and the Microsoft Store badge script. The GitHub Pages home page loads badge images from Shields.io and a script for heading links from cdnjs. Your browser shares information such as your IP address and browser details with those providers even if you do not click a link.</p>
+<h2>4. Ads, analytics and external links</h2>
+<p>The public source code for the distribution website contains no advertising tags, affiliate links or dedicated analytics tags.</p>
+<p>When you follow links to GitHub, Microsoft Store, Ko-fi or other services, their own privacy policies govern how they handle access logs and cookies.</p>
+<h2>5. Contact</h2>
+<p>Use GitHub Issues for bug reports and feature requests. Posts are public. Please leave out personal information, API keys and private documents.</p>
+<ul><li><a href="https://github.com/toukanno/rainbowmd-pages/issues">GitHub Issues</a></li><li><a href="https://github.com/toukanno/rainbowmd-pages">Repository</a></li><li><a href="https://toukanno.github.io/rainbowmd-pages/">Distribution page</a></li></ul>
+<p>Last updated December 26, 2026</p>
+</article>
 </body>
 </html>
