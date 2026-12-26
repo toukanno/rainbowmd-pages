@@ -2,7 +2,7 @@ import { useApp } from "../context/AppContext"
 import { t } from "../i18n"
 
 export default function Footer() {
-  const { lang, theme } = useApp()
+  const { lang } = useApp()
 
   return (
     <footer className="relative border-t border-zinc-800/40 px-6 py-14">
