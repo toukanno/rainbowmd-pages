@@ -82,12 +82,14 @@ export const translations = {
     ppIntro: "toukanno が提供する RainbowMD では、利用する機能や開くページによって、情報の送信先が異なります。",
     ppSections: [
       {
+        id: "editing",
         title: "アプリでの編集と保存",
         paragraphs: [
           "Markdown 文書は、利用者が指定した場所に保存します。クラウド同期フォルダーに保存した場合は、同期サービスがそのファイルを扱います。",
         ],
       },
       {
+        id: "ai",
         title: "アプリの AI アシスタント",
         paragraphs: [
           "外部 API を使って要約や翻訳などを依頼すると、指示や処理対象の文章が、設定した AI サービス（OpenAI、Anthropic など）に送信されます。",
@@ -95,6 +97,7 @@ export const translations = {
         ],
       },
       {
+        id: "traffic",
         title: "配布サイトを開いたときの通信",
         paragraphs: [
           "ページの配信時に、ホスティング事業者が IP アドレスやアクセス日時などを記録する場合があります。",
@@ -102,6 +105,7 @@ export const translations = {
         ],
       },
       {
+        id: "ads",
         title: "広告・アクセス解析と外部リンク",
         paragraphs: [
           "配布サイトの公開コードには、広告配信タグ、アフィリエイトリンク、専用のアクセス解析タグを設置していません。",
@@ -109,6 +113,7 @@ export const translations = {
         ],
       },
       {
+        id: "contact",
         title: "お問い合わせ",
         paragraphs: [
           "不具合の報告や機能のご要望は GitHub Issues にお寄せください。投稿は一般に公開されます。個人情報や API キー、非公開の文書は掲載しないでください。",
@@ -204,12 +209,14 @@ export const translations = {
     ppIntro: "RainbowMD is provided by toukanno. Who receives information depends on which feature you use or page you visit.",
     ppSections: [
       {
+        id: "editing",
         title: "Editing and saving in the app",
         paragraphs: [
           "You choose where to save your Markdown documents. If you save a file in a cloud-synced folder, the sync service handles that file.",
         ],
       },
       {
+        id: "ai",
         title: "AI assistant in the app",
         paragraphs: [
           "When you request a summary, translation or other task through an external API, the app sends your instructions and the text to be processed to the AI service you configured, such as OpenAI or Anthropic.",
@@ -217,6 +224,7 @@ export const translations = {
         ],
       },
       {
+        id: "traffic",
         title: "When you visit the website",
         paragraphs: [
           "The hosting provider may log your IP address and the time of your visit when it serves a page.",
@@ -224,6 +232,7 @@ export const translations = {
         ],
       },
       {
+        id: "ads",
         title: "Ads, analytics and external links",
         paragraphs: [
           "The public source code for the distribution website contains no advertising tags, affiliate links or dedicated analytics tags.",
@@ -231,6 +240,7 @@ export const translations = {
         ],
       },
       {
+        id: "contact",
         title: "Contact",
         paragraphs: [
           "Use GitHub Issues for bug reports and feature requests. Posts are public. Please leave out personal information, API keys and private documents.",

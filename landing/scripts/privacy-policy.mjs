@@ -39,8 +39,9 @@ function policyShape(lang) {
     checkText(copy[key], lang + "." + key)
   }
   assert.ok(Array.isArray(copy.ppSections) && copy.ppSections.length > 0)
-  return copy.ppSections.map(({ title, paragraphs, links = [] }, index) => {
+  return copy.ppSections.map(({ id, title, paragraphs, links = [] }, index) => {
     const field = lang + ".ppSections[" + index + "]"
+    checkText(id, field + ".id")
     checkText(title, field + ".title")
     assert.ok(Array.isArray(paragraphs) && paragraphs.length > 0, field + ".paragraphs")
     paragraphs.forEach((text, i) => checkText(text, field + ".paragraphs[" + i + "]"))
@@ -49,7 +50,7 @@ function policyShape(lang) {
       assert.equal(new URL(href).protocol, "https:")
       return href
     })
-    return { paragraphs: paragraphs.length, urls }
+    return { id, paragraphs: paragraphs.length, urls }
   })
 }
 
