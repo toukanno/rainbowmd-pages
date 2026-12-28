@@ -39,6 +39,16 @@ function policyShape(lang) {
     checkText(copy[key], lang + "." + key)
   }
   assert.ok(Array.isArray(copy.ppSections) && copy.ppSections.length > 0)
+  // 節の ID はアイコンと React のキーに使う。言語間で同じ重複があっても検出する。
+  const ids = copy.ppSections.map(section => section.id)
+  assert.equal(new Set(ids).size, ids.length, lang + " の節 ID が重複しています")
+  const ai = copy.ppSections.find(section => section.id === "ai")
+  assert.ok(ai, lang + " の AI に関する説明がありません")
+  const disclosure = ai.paragraphs.join("\n")
+  const terms = lang === "ja" ? ["平文", "カスタム URL", "認証"] : ["plain text", "custom URL", "authentication"]
+  for (const term of ["2.1.2", "2.2.1", "user-settings.json", "safeStorage", ...terms]) {
+    assert.ok(disclosure.includes(term), lang + " の API キーの説明に不足があります " + term)
+  }
   return copy.ppSections.map(({ id, title, paragraphs, links = [] }, index) => {
     const field = lang + ".ppSections[" + index + "]"
     checkText(id, field + ".id")

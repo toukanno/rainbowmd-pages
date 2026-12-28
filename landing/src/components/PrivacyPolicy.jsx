@@ -67,7 +67,7 @@ export default function PrivacyPolicy() {
               {/* Section header */}
               <div className="mb-5 flex items-center gap-3">
                 <div className={`inline-flex rounded-xl ${theme.bgIcon} p-2.5 ${theme.textIcon}`}>
-                  {icons[sec.id]}
+                  {Object.hasOwn(icons, sec.id) ? icons[sec.id] : icons.editing}
                 </div>
                 <h2 className="text-xl font-bold">
                   <span className="mr-2 text-zinc-600">{idx + 1}.</span>
@@ -76,7 +76,7 @@ export default function PrivacyPolicy() {
               </div>
 
               {sec.paragraphs.map((text) => (
-                <p key={text} className="mb-3 leading-relaxed text-zinc-300">
+                <p key={text} className="mb-3 [overflow-wrap:anywhere] leading-relaxed text-zinc-300">
                   {text}
                 </p>
               ))}
