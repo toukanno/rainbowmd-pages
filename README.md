@@ -74,7 +74,9 @@ Electron ベースで動作し、Windows / macOS に対応しています。
 
 ## プライバシーポリシー
 
-[プライバシーポリシー](https://landing-tau-woad.vercel.app/#privacy-policy)を参照してください。
+[プライバシーポリシー](https://toukanno.github.io/rainbowmd-pages/privacy-policy.html)（[English](https://toukanno.github.io/rainbowmd-pages/privacy-policy.html#en)）で、アプリの AI 機能と配布サイトの通信について説明しています。
+
+文面を更新する際は、`landing/src/i18n.js` の日本語・英語を編集し、`landing` で `npm run privacy:sync` と `npm test` を実行します。生成した `privacy-policy.html` も同じ PR に含めてください。
 
 ## ライセンス
 

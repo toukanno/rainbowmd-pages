@@ -1,4 +1,4 @@
-const translations = {
+export const translations = {
   ja: {
     // Header
     headerColor: "カラー",
@@ -77,44 +77,55 @@ const translations = {
     downloadBadgeLabel: "Microsoft Store でも入手できます",
 
     // Privacy Policy
-    ppTitle: "Privacy Policy",
-    ppSubtitle: "ユーザーのプライバシー保護について",
-    ppIntro: "本ページは RainbowMD に関するプライバシーポリシーです。配布ページ、サポートページ、および関連リンクにおいて取得されうる情報の取り扱いについて説明します。",
-    ppIntro2: "RainbowMD の利用において、ユーザーのプライバシーを尊重し、必要最小限の情報のみを扱うことを基本方針としています。",
-    ppS1Title: "取得する情報",
-    ppS1P1: "当サイトでは、通常の閲覧において個人を特定できる情報を積極的に収集することはありません。",
-    ppS1P2: "ただし、以下の場合において外部サービス側で情報が処理される場合があります。",
-    ppS1L1: "外部サイトへのリンクをクリックした場合",
-    ppS1L2: "アクセス解析ツールが利用されている場合",
-    ppS1L3: "広告配信サービスが利用されている場合",
-    ppS1P3: "これらの情報処理は、各サービス提供者のポリシーに基づいて行われます。",
-    ppS2Title: "外部サービスについて",
-    ppS2P1: "当サイトでは、以下の外部サービスへのリンクを掲載する場合があります。",
-    ppS2L1: "Booth の商品ページ",
-    ppS2L2: "GitHub のリポジトリページ",
-    ppS2L3: "Ko-fi の支援ページ",
-    ppS2L4: "アフィリエイト広告を含む外部リンク",
-    ppS2P2: "これらのサービスでは、それぞれの運営元が定めるプライバシーポリシーおよび利用規約に基づき、ユーザー情報が取り扱われます。",
-    ppS2P3: "外部サービスの利用に関しては、各サービスの公式ポリシーをご確認ください。",
-    ppS3Title: "広告・アフィリエイトリンクについて",
-    ppS3P1: "当サイトでは、一部のページにおいて以下を利用する場合があります。",
-    ppS3L1: "Google AdSense などの広告配信サービス",
-    ppS3L2: "アフィリエイトリンク",
-    ppS3P2: "広告配信事業者は Cookie を使用し、ユーザーの過去のアクセス情報に基づいて広告を表示することがあります。",
-    ppS3P3: "また、アフィリエイトリンクを経由して商品やサービスの申込みが行われた場合、サイト運営者が紹介料を受け取ることがあります。",
-    ppS3P4: "なお、以下の方法で広告のパーソナライズ設定を変更できます。",
-    ppS3L3: "Google の広告設定ページ",
-    ppS3L4: "www.aboutads.info による Cookie 無効化",
-    ppS4Title: "免責事項",
-    ppS4P1: "当サイトから移動した先の外部サイトにおいて提供される情報、サービス、商品等については、各サイトの運営方針に基づきます。",
-    ppS4P2: "外部サイトの内容や情報について、当サイトは一切の責任を負いません。",
-    ppS4P3: "最新の利用条件およびプライバシーポリシーについては、各公式サイトをご確認ください。",
-    ppS5Title: "お問い合わせ",
-    ppS5P1: "RainbowMD に関するお問い合わせ・不具合報告は、以下の公開ページをご利用ください。",
-    ppS5L1: "GitHub Issues（バグ報告・機能要望）",
-    ppS5L2: "GitHub リポジトリ",
-    ppS5L3: "配布ページ",
-    ppUpdated: "最終更新日: 2026年3月",
+    ppTitle: "プライバシーポリシー",
+    ppSubtitle: "RainbowMD のデスクトップアプリと配布サイト",
+    ppIntro: "toukanno が提供する RainbowMD では、利用する機能や開くページによって、情報の送信先が異なります。",
+    ppSections: [
+      {
+        id: "editing",
+        title: "アプリでの編集と保存",
+        paragraphs: [
+          "Markdown 文書は、利用者が指定した場所に保存します。クラウド同期フォルダーに保存した場合は、同期サービスがそのファイルを扱います。",
+        ],
+      },
+      {
+        id: "ai",
+        title: "アプリの AI アシスタント",
+        paragraphs: [
+          "外部 API を使って要約や翻訳などを依頼すると、指示や処理対象の文章が、設定した AI サービス（OpenAI、Anthropic など）に送信されます。",
+          "送信前に内容を確認し、機密情報や個人情報は含めないでください。送信後のデータの取り扱いは、利用するサービスの規約と設定によって異なります。",
+        ],
+      },
+      {
+        id: "traffic",
+        title: "配布サイトを開いたときの通信",
+        paragraphs: [
+          "ページの配信時に、ホスティング事業者が IP アドレスやアクセス日時などを記録する場合があります。",
+          "React 版の製品紹介ページは Google Fonts と Microsoft Store のバッジ用スクリプトを読み込みます。GitHub Pages のトップページは Shields.io のバッジ画像と、cdnjs の見出しリンク用スクリプトを読み込みます。リンクをクリックしなくても、ブラウザーから各配信元に IP アドレスやブラウザー情報などが伝わります。",
+        ],
+      },
+      {
+        id: "ads",
+        title: "広告・アクセス解析と外部リンク",
+        paragraphs: [
+          "配布サイトの公開コードには、広告配信タグ、アフィリエイトリンク、専用のアクセス解析タグを設置していません。",
+          "GitHub、Microsoft Store、Ko-fi などのリンク先では、各サービスのプライバシーポリシーに従って、アクセス情報や Cookie などが扱われます。",
+        ],
+      },
+      {
+        id: "contact",
+        title: "お問い合わせ",
+        paragraphs: [
+          "不具合の報告や機能のご要望は GitHub Issues にお寄せください。投稿は一般に公開されます。個人情報や API キー、非公開の文書は掲載しないでください。",
+        ],
+        links: [
+          { label: "GitHub Issues", href: "https://github.com/toukanno/rainbowmd-pages/issues" },
+          { label: "リポジトリ", href: "https://github.com/toukanno/rainbowmd-pages" },
+          { label: "配布ページ", href: "https://toukanno.github.io/rainbowmd-pages/" },
+        ],
+      },
+    ],
+    ppUpdated: "最終更新日 2026年12月26日",
     ppBack: "トップに戻る",
 
     // Footer
@@ -194,43 +205,54 @@ const translations = {
 
     // Privacy Policy
     ppTitle: "Privacy Policy",
-    ppSubtitle: "How we protect your privacy",
-    ppIntro: "This page describes the privacy policy for RainbowMD. It explains how information may be handled on distribution pages, support pages, and related links.",
-    ppIntro2: "We respect user privacy and handle only the minimum necessary information when using RainbowMD.",
-    ppS1Title: "Information We Collect",
-    ppS1P1: "This site does not actively collect personally identifiable information during normal browsing.",
-    ppS1P2: "However, information may be processed by external services in the following cases:",
-    ppS1L1: "When you click links to external sites",
-    ppS1L2: "When analytics tools are in use",
-    ppS1L3: "When ad delivery services are in use",
-    ppS1P3: "Such information processing is carried out based on each service provider's policy.",
-    ppS2Title: "External Services",
-    ppS2P1: "This site may contain links to the following external services:",
-    ppS2L1: "Booth product pages",
-    ppS2L2: "GitHub repository pages",
-    ppS2L3: "Ko-fi support pages",
-    ppS2L4: "External links including affiliate advertisements",
-    ppS2P2: "User information on these services is handled according to the privacy policies and terms of service established by each operator.",
-    ppS2P3: "Please refer to each service's official policy regarding the use of external services.",
-    ppS3Title: "Advertising & Affiliate Links",
-    ppS3P1: "Some pages on this site may use the following:",
-    ppS3L1: "Ad delivery services such as Google AdSense",
-    ppS3L2: "Affiliate links",
-    ppS3P2: "Ad delivery providers may use cookies to display ads based on your past access information.",
-    ppS3P3: "If a product or service is purchased through an affiliate link, the site operator may receive a referral fee.",
-    ppS3P4: "You can change your ad personalization settings using the following methods:",
-    ppS3L3: "Google Ads Settings page",
-    ppS3L4: "Cookie opt-out via www.aboutads.info",
-    ppS4Title: "Disclaimer",
-    ppS4P1: "Information, services, and products provided on external sites accessed from this site are governed by each site's operating policies.",
-    ppS4P2: "This site assumes no responsibility for the content or information on external sites.",
-    ppS4P3: "Please refer to each official site for the latest terms of use and privacy policies.",
-    ppS5Title: "Contact",
-    ppS5P1: "For inquiries or bug reports about RainbowMD, please use the following public pages:",
-    ppS5L1: "GitHub Issues (Bug Reports & Feature Requests)",
-    ppS5L2: "GitHub Repository",
-    ppS5L3: "Distribution Page",
-    ppUpdated: "Last updated: March 2026",
+    ppSubtitle: "RainbowMD desktop app and distribution website",
+    ppIntro: "RainbowMD is provided by toukanno. Who receives information depends on which feature you use or page you visit.",
+    ppSections: [
+      {
+        id: "editing",
+        title: "Editing and saving in the app",
+        paragraphs: [
+          "You choose where to save your Markdown documents. If you save a file in a cloud-synced folder, the sync service handles that file.",
+        ],
+      },
+      {
+        id: "ai",
+        title: "AI assistant in the app",
+        paragraphs: [
+          "When you request a summary, translation or other task through an external API, the app sends your instructions and the text to be processed to the AI service you configured, such as OpenAI or Anthropic.",
+          "Review the text first and leave out confidential or personal information. How the provider handles the submitted data depends on its terms and your settings.",
+        ],
+      },
+      {
+        id: "traffic",
+        title: "When you visit the website",
+        paragraphs: [
+          "The hosting provider may log your IP address and the time of your visit when it serves a page.",
+          "The React landing page in this repository loads Google Fonts and the Microsoft Store badge script. The GitHub Pages home page loads badge images from Shields.io and a script for heading links from cdnjs. Your browser shares information such as your IP address and browser details with those providers even if you do not click a link.",
+        ],
+      },
+      {
+        id: "ads",
+        title: "Ads, analytics and external links",
+        paragraphs: [
+          "The public source code for the distribution website contains no advertising tags, affiliate links or dedicated analytics tags.",
+          "When you follow links to GitHub, Microsoft Store, Ko-fi or other services, their own privacy policies govern how they handle access logs and cookies.",
+        ],
+      },
+      {
+        id: "contact",
+        title: "Contact",
+        paragraphs: [
+          "Use GitHub Issues for bug reports and feature requests. Posts are public. Please leave out personal information, API keys and private documents.",
+        ],
+        links: [
+          { label: "GitHub Issues", href: "https://github.com/toukanno/rainbowmd-pages/issues" },
+          { label: "Repository", href: "https://github.com/toukanno/rainbowmd-pages" },
+          { label: "Distribution page", href: "https://toukanno.github.io/rainbowmd-pages/" },
+        ],
+      },
+    ],
+    ppUpdated: "Last updated December 26, 2026",
     ppBack: "Back to Top",
 
     footerCopyright: "All rights reserved.",
