@@ -1,0 +1,3 @@
+# インストーラーは GitHub Pages と Releases で配る。Vercel には載せない
+/releases
+/windows
