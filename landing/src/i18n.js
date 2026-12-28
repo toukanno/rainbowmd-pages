@@ -93,6 +93,9 @@ export const translations = {
         title: "アプリの AI アシスタント",
         paragraphs: [
           "外部 API を使って要約や翻訳などを依頼すると、指示や処理対象の文章が、設定した AI サービス（OpenAI、Anthropic など）に送信されます。",
+          "Windows 版 2.1.2（インストーラー）と macOS 版 2.2.1（ZIP）では、API キーを端末内のユーザーデータフォルダーにある user-settings.json に保存します。ポータブル用の保存先が指定されている場合は、そちらに保存します。ほかのバージョンやストア版では動作が異なる場合があります。",
+          "保存時には Electron の safeStorage でキーを暗号化します。暗号化を利用できない場合や処理に失敗した場合は平文で保存されるため、設定ファイルを共有しないでください。",
+          "これらの配布版では、AI 機能の利用時に、認証用の API キーも設定した接続先に送信されます。カスタム URL を使う場合は、送信前に信頼できる接続先か確認してください。",
           "送信前に内容を確認し、機密情報や個人情報は含めないでください。送信後のデータの取り扱いは、利用するサービスの規約と設定によって異なります。",
         ],
       },
@@ -125,7 +128,7 @@ export const translations = {
         ],
       },
     ],
-    ppUpdated: "最終更新日 2026年12月26日",
+    ppUpdated: "最終更新日 2026年12月28日",
     ppBack: "トップに戻る",
 
     // Footer
@@ -220,6 +223,9 @@ export const translations = {
         title: "AI assistant in the app",
         paragraphs: [
           "When you request a summary, translation or other task through an external API, the app sends your instructions and the text to be processed to the AI service you configured, such as OpenAI or Anthropic.",
+          "The Windows 2.1.2 installer and macOS 2.2.1 ZIP releases store your API key on your device in user-settings.json in the app’s user data folder. If a portable directory is configured, the app saves the file there instead. Other versions and store editions may behave differently.",
+          "The app uses Electron’s safeStorage to encrypt the key. If encryption is unavailable or fails, the app saves the key in plain text. Keep your settings file private.",
+          "When you use AI features in these releases, the app also sends your API key to the configured endpoint for authentication. If you use a custom URL, check that you trust the destination before sending a request.",
           "Review the text first and leave out confidential or personal information. How the provider handles the submitted data depends on its terms and your settings.",
         ],
       },
@@ -252,7 +258,7 @@ export const translations = {
         ],
       },
     ],
-    ppUpdated: "Last updated December 26, 2026",
+    ppUpdated: "Last updated December 28, 2026",
     ppBack: "Back to Top",
 
     footerCopyright: "All rights reserved.",

@@ -23,6 +23,9 @@
 <p>Markdown 文書は、利用者が指定した場所に保存します。クラウド同期フォルダーに保存した場合は、同期サービスがそのファイルを扱います。</p>
 <h2>2. アプリの AI アシスタント</h2>
 <p>外部 API を使って要約や翻訳などを依頼すると、指示や処理対象の文章が、設定した AI サービス（OpenAI、Anthropic など）に送信されます。</p>
+<p>Windows 版 2.1.2（インストーラー）と macOS 版 2.2.1（ZIP）では、API キーを端末内のユーザーデータフォルダーにある user-settings.json に保存します。ポータブル用の保存先が指定されている場合は、そちらに保存します。ほかのバージョンやストア版では動作が異なる場合があります。</p>
+<p>保存時には Electron の safeStorage でキーを暗号化します。暗号化を利用できない場合や処理に失敗した場合は平文で保存されるため、設定ファイルを共有しないでください。</p>
+<p>これらの配布版では、AI 機能の利用時に、認証用の API キーも設定した接続先に送信されます。カスタム URL を使う場合は、送信前に信頼できる接続先か確認してください。</p>
 <p>送信前に内容を確認し、機密情報や個人情報は含めないでください。送信後のデータの取り扱いは、利用するサービスの規約と設定によって異なります。</p>
 <h2>3. 配布サイトを開いたときの通信</h2>
 <p>ページの配信時に、ホスティング事業者が IP アドレスやアクセス日時などを記録する場合があります。</p>
@@ -33,7 +36,7 @@
 <h2>5. お問い合わせ</h2>
 <p>不具合の報告や機能のご要望は GitHub Issues にお寄せください。投稿は一般に公開されます。個人情報や API キー、非公開の文書は掲載しないでください。</p>
 <ul><li><a href="https://github.com/toukanno/rainbowmd-pages/issues">GitHub Issues</a></li><li><a href="https://github.com/toukanno/rainbowmd-pages">リポジトリ</a></li><li><a href="https://toukanno.github.io/rainbowmd-pages/">配布ページ</a></li></ul>
-<p>最終更新日 2026年12月26日</p>
+<p>最終更新日 2026年12月28日</p>
 </article>
 <article id="en" lang="en">
 <h1>Privacy Policy</h1>
@@ -43,6 +46,9 @@
 <p>You choose where to save your Markdown documents. If you save a file in a cloud-synced folder, the sync service handles that file.</p>
 <h2>2. AI assistant in the app</h2>
 <p>When you request a summary, translation or other task through an external API, the app sends your instructions and the text to be processed to the AI service you configured, such as OpenAI or Anthropic.</p>
+<p>The Windows 2.1.2 installer and macOS 2.2.1 ZIP releases store your API key on your device in user-settings.json in the app’s user data folder. If a portable directory is configured, the app saves the file there instead. Other versions and store editions may behave differently.</p>
+<p>The app uses Electron’s safeStorage to encrypt the key. If encryption is unavailable or fails, the app saves the key in plain text. Keep your settings file private.</p>
+<p>When you use AI features in these releases, the app also sends your API key to the configured endpoint for authentication. If you use a custom URL, check that you trust the destination before sending a request.</p>
 <p>Review the text first and leave out confidential or personal information. How the provider handles the submitted data depends on its terms and your settings.</p>
 <h2>3. When you visit the website</h2>
 <p>The hosting provider may log your IP address and the time of your visit when it serves a page.</p>
@@ -53,7 +59,7 @@
 <h2>5. Contact</h2>
 <p>Use GitHub Issues for bug reports and feature requests. Posts are public. Please leave out personal information, API keys and private documents.</p>
 <ul><li><a href="https://github.com/toukanno/rainbowmd-pages/issues">GitHub Issues</a></li><li><a href="https://github.com/toukanno/rainbowmd-pages">Repository</a></li><li><a href="https://toukanno.github.io/rainbowmd-pages/">Distribution page</a></li></ul>
-<p>Last updated December 26, 2026</p>
+<p>Last updated December 28, 2026</p>
 </article>
 </body>
 </html>
