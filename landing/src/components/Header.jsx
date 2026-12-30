@@ -82,9 +82,9 @@ export default function Header() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-3 py-3 sm:px-6">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-1.5 text-lg font-bold">
+        <a href="#" className="flex shrink-0 items-center gap-1.5 text-lg font-bold">
           <span className="hero-gradient-text bg-clip-text text-transparent">
             Rainbow
           </span>
@@ -92,7 +92,20 @@ export default function Header() {
         </a>
 
         {/* Right controls */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-3">
+          {/* Main portal: icon-only on narrow screens, with an accessible name */}
+          <a
+            href="https://toukanno.com/"
+            aria-label={lang === "ja" ? "メインサイトへ戻る" : "Back to main site"}
+            title={lang === "ja" ? "メインサイトへ戻る" : "Back to main site"}
+            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded-xl glass px-2 text-xs font-medium text-zinc-300 transition-all duration-200 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400 sm:px-3"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+            </svg>
+            <span className="hidden sm:inline">{lang === "ja" ? "メインサイト" : "Main site"}</span>
+          </a>
+
           {/* Learn More link */}
           <a
             href="#features"
