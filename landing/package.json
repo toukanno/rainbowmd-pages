@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "test": "node scripts/privacy-policy.mjs",
+    "test": "node scripts/privacy-policy.mjs && node scripts/portal-link.mjs",
     "privacy:sync": "node scripts/privacy-policy.mjs --write",
     "preview": "vite preview"
   },
