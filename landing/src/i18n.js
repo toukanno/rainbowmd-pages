@@ -78,14 +78,15 @@ export const translations = {
 
     // Privacy Policy
     ppTitle: "プライバシーポリシー",
-    ppSubtitle: "RainbowMD のデスクトップアプリと配布サイト",
-    ppIntro: "toukanno が提供する RainbowMD では、利用する機能や開くページによって、情報の送信先が異なります。",
+    ppSubtitle: "RainbowMD・RainbowMD2 のデスクトップアプリと配布サイト",
+    ppIntro: "toukanno が提供する RainbowMD と RainbowMD2（Microsoft Store 版の名称）では、利用する機能や開くページによって、情報の送信先が異なります。",
     ppSections: [
       {
         id: "editing",
         title: "アプリでの編集と保存",
         paragraphs: [
           "Markdown 文書は、利用者が指定した場所に保存します。クラウド同期フォルダーに保存した場合は、同期サービスがそのファイルを扱います。",
+          "アプリは、文書や設定を開発者のサーバーに送信しません。文書に外部の画像や動画の URL が含まれる場合は、プレビュー時に配信元へ IP アドレスなどが伝わることがあります。",
         ],
       },
       {
@@ -208,14 +209,15 @@ export const translations = {
 
     // Privacy Policy
     ppTitle: "Privacy Policy",
-    ppSubtitle: "RainbowMD desktop app and distribution website",
-    ppIntro: "RainbowMD is provided by toukanno. Who receives information depends on which feature you use or page you visit.",
+    ppSubtitle: "RainbowMD and RainbowMD2 desktop apps and distribution website",
+    ppIntro: "RainbowMD and RainbowMD2 (its name on the Microsoft Store) are provided by toukanno. Who receives information depends on which feature you use or page you visit.",
     ppSections: [
       {
         id: "editing",
         title: "Editing and saving in the app",
         paragraphs: [
           "You choose where to save your Markdown documents. If you save a file in a cloud-synced folder, the sync service handles that file.",
+          "The app does not send your documents or settings to the developer's servers. If a document contains URLs of remote images or videos, showing the preview may share information such as your IP address with their hosts.",
         ],
       },
       {
