@@ -129,7 +129,7 @@ export const translations = {
         ],
       },
     ],
-    ppUpdated: "最終更新日 2026年12月28日",
+    ppUpdated: "最終更新日 2026年12月30日",
     ppBack: "トップに戻る",
 
     // Footer
@@ -260,7 +260,7 @@ export const translations = {
         ],
       },
     ],
-    ppUpdated: "Last updated December 28, 2026",
+    ppUpdated: "Last updated December 30, 2026",
     ppBack: "Back to Top",
 
     footerCopyright: "All rights reserved.",
