@@ -24,6 +24,10 @@ export default function Footer() {
 
         {/* Links */}
         <nav className="flex flex-wrap items-center justify-center gap-6 text-sm text-zinc-500">
+          <a href="https://toukanno.com/" className="inline-flex items-center gap-2 rounded-xl glass px-4 py-2 font-medium text-zinc-300 transition-colors duration-200 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-violet-400">
+            <span aria-hidden="true">←</span>
+            {lang === "ja" ? "メインサイトへ戻る" : "Back to main site"}
+          </a>
           <a href="https://github.com/toukanno/rainbowmd-pages" target="_blank" rel="noopener noreferrer" className="transition-colors duration-200 hover:text-violet-400">
             GitHub
           </a>
