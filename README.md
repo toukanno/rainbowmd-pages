@@ -57,8 +57,8 @@ AI アシスタントには、使うサービスの API キーが必要です。
 
 | 場所 | 中身 |
 |:--|:--|
-| [`site/`](site/) | 公開中の [rainbowmd.toukanno.com](https://rainbowmd.toukanno.com/) |
-| [`landing/`](landing/) | React 版の紹介ページと、プライバシーポリシーの原稿 |
+| [`site/`](https://github.com/toukanno/rainbowmd-pages/tree/main/site) | 公開中の [rainbowmd.toukanno.com](https://rainbowmd.toukanno.com/) |
+| [`landing/`](https://github.com/toukanno/rainbowmd-pages/tree/main/landing) | React 版の紹介ページと、プライバシーポリシーの原稿 |
 | [`privacy-policy.html`](privacy-policy.html) | 公開中のプライバシーポリシー |
 
 プライバシーポリシーを更新する際は、`landing/src/i18n.js` の日本語・英語を編集し、`landing` で `npm run privacy:sync` と `npm test` を実行します。生成した `privacy-policy.html` も同じ PR に含めてください。
