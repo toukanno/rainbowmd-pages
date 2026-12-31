@@ -1,87 +1,74 @@
 # RainbowMD
 
-リアルタイムプレビュー付き Markdown エディタ
+左で書いて、右で仕上がりを見る。9種類のテーマから選べる、無料の Markdown エディタです。
 
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)](#ダウンロード)
-[![Built with Electron](https://img.shields.io/badge/built%20with-Electron-47848F)](https://www.electronjs.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Web-blue)](#使い始める)
 [![Latest Release](https://img.shields.io/github/v/release/toukanno/rainbowmd-pages?label=latest)](https://github.com/toukanno/rainbowmd-pages/releases/latest)
 
----
+![RainbowMD の画面。左に Markdown、右にプレビューが並んでいる](landing/public/img/ss-main.png)
 
-## 概要
+**[Web版をすぐ試す](https://rainbowmd-web.vercel.app/)**（インストール不要） ／ [紹介ページ](https://rainbowmd.toukanno.com/)
 
-RainbowMD は、左ペインで Markdown を書くと右ペインにリアルタイムで HTML プレビューが表示されるデスクトップエディタです。
-Electron ベースで動作し、Windows / macOS に対応しています。
+## 使い始める
 
-## 機能
-
-### エディタ
-- Markdown リアルタイムプレビュー（左右分割）
-- 書式ツールバー（見出し / 太字 / 斜体 / コードブロックなど）
-- 行番号・カラム番号表示（ステータスバー）
-- Tab キーによるインデント対応
-- ワード数・文字数カウント
-
-### 検索
-- 検索・置換（Cmd+F / Cmd+H）
-- 正規表現検索対応
-
-### AI アシスタント
-- 文章の校正・要約・翻訳・改善
-- OpenAI / Anthropic API 対応
-- 結果をワンクリックでドキュメントに挿入
-
-### エクスポート
-- HTML / PDF / JS / JSON エクスポート
-- Markdown / HTML クリップボードコピー
-
-### UI・カスタマイズ
-- 8種類のカラーテーマ（ダーク / ライト / オーシャン / フォレスト / サンセット / ミッドナイト / ペーパー / 桜）
-- ウィンドウ透明度調整（40%〜100%）
-- 日本語 / 英語 完全対応
-- アウトライン表示
-
-## ダウンロード
-
-### macOS
-
-| 配布形式 | リンク |
+| 環境 | 入手先 |
 |:--|:--|
-| Mac App Store | 審査中 |
-| DMG (Apple Silicon) | [RainbowMD-2.2.1-arm64.dmg](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-arm64.dmg) |
-| DMG (Intel) | [RainbowMD-2.2.1-x64.dmg](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-x64.dmg) |
-| ZIP (Apple Silicon) | [RainbowMD-2.2.1-arm64.zip](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-arm64.zip) |
-| ZIP (Intel) | [RainbowMD-2.2.1-x64.zip](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-x64.zip) |
+| ブラウザ | [Web版を開く](https://rainbowmd-web.vercel.app/) |
+| Windows 10 / 11 | [Microsoft Store](https://apps.microsoft.com/detail/9N0MG9WF2LBG)（ストアでの名前は **RainbowMD2**） |
+| macOS（Apple Silicon） | [DMG](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-arm64.dmg) ／ [ZIP](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-arm64.zip)（2.2.1） |
+| macOS（Intel） | [DMG](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-x64.dmg) ／ [ZIP](https://github.com/toukanno/rainbowmd-pages/releases/download/v2.2.1/RainbowMD-2.2.1-x64.zip)（2.2.1） |
 
-> macOS 12.0 (Monterey) 以降対応
+- Mac 版は macOS 10.15 以降で動きます。Apple Silicon か Intel かは、アップルメニューの「この Mac について」で確認できます。
+- Mac 版 2.2.1 は Apple の開発者証明書で署名していないため、初回の起動時に警告が出ます。ダウンロードしたファイルが本物かは、[リリース](https://github.com/toukanno/rainbowmd-pages/releases/tag/v2.2.1)にある `SHA256SUMS.txt` の値と見比べて確かめられます。開く手順は [Apple の案内](https://support.apple.com/ja-jp/102445)にあります。
+- Windows の以前のインストーラー（2.1.2）は[リリース一覧](https://github.com/toukanno/rainbowmd-pages/releases)に残しています。新しく入れるときは Microsoft Store 版を選んでください。
 
-### Windows
+## できること
 
-| 配布形式 | リンク |
+| | |
 |:--|:--|
-| Microsoft Store | [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20it-blue?logo=microsoft)](https://apps.microsoft.com/detail/9N0MG9WF2LBG) |
-| インストーラー (.exe) | [RainbowMD.Setup.2.1.2.exe](https://toukanno.github.io/rainbowmd-pages/releases/windows/download/v2.1.2/RainbowMD.Setup.2.1.2.exe) |
+| **書きながら確認** | 入力するとすぐプレビューに反映。分割、エディタだけ、プレビューだけの3つの表示を切り替えられます |
+| **書式の入力** | 見出し、太字、表、リンク、画像、チェックリストなどをツールバーから入れられます |
+| **検索と置換** | 正規表現も使えます（`Ctrl+F` ／ `Ctrl+H`、Mac は `Cmd`） |
+| **見出しの一覧** | 長い文章でも、見出しから目的の場所へ移動できます |
+| **AI アシスタント** | 校正、要約、英訳、和訳、改善、続きの執筆。OpenAI、Anthropic、OpenRouter、Groq、Ollama などを選べます |
+| **書き出し** | HTML、PDF、CSV（文中の表）。設定で JS と JSON も選べます。Markdown や HTML のコピーもできます |
+| **見た目** | 9種類のテーマ、フォント、ウィンドウの透明度（デスクトップ版）、日本語と英語の切り替え |
 
-> Windows 10 以降対応
+AI アシスタントには、使うサービスの API キーが必要です。書いた文章は、AI に頼んだときに選んだサービスへ送られます。ほかの機能は API キーなしで使えます。
 
-## 技術スタック
+### テーマの例
 
-- [Electron](https://www.electronjs.org/)
-- [marked.js](https://marked.js.org/) — Markdown パーサー
-- [highlight.js](https://highlightjs.org/) — コードハイライト
-- HTML / CSS / JavaScript
+| ミッドナイト | ペーパー | フォレスト |
+|:-:|:-:|:-:|
+| ![ミッドナイト](landing/public/img/theme-midnight.png) | ![ペーパー](landing/public/img/theme-paper.png) | ![フォレスト](landing/public/img/theme-forest_jp.png) |
 
-## プライバシーポリシー
+ほかに、ダーク、ライト、夕方、オーシャン、サンセット、桜があります。
+
+## 困ったとき
+
+不具合の報告と要望は [Issues](https://github.com/toukanno/rainbowmd-pages/issues) へお願いします。公開の場所なので、API キーや個人情報は書かないでください。
 
 [プライバシーポリシー](https://toukanno.github.io/rainbowmd-pages/privacy-policy.html)（[English](https://toukanno.github.io/rainbowmd-pages/privacy-policy.html#en)）で、アプリの AI 機能と配布サイトの通信について説明しています。
 
-文面を更新する際は、`landing/src/i18n.js` の日本語・英語を編集し、`landing` で `npm run privacy:sync` と `npm test` を実行します。生成した `privacy-policy.html` も同じ PR に含めてください。
+## このリポジトリについて
+
+配布ファイル、紹介ページ、プライバシーポリシーを置いています。アプリ本体のソースコードは入っていません。
+
+| 場所 | 中身 |
+|:--|:--|
+| [`site/`](site/) | 公開中の [rainbowmd.toukanno.com](https://rainbowmd.toukanno.com/) |
+| [`landing/`](landing/) | React 版の紹介ページと、プライバシーポリシーの原稿 |
+| [`privacy-policy.html`](privacy-policy.html) | 公開中のプライバシーポリシー |
+
+プライバシーポリシーを更新する際は、`landing/src/i18n.js` の日本語・英語を編集し、`landing` で `npm run privacy:sync` と `npm test` を実行します。生成した `privacy-policy.html` も同じ PR に含めてください。
+
+アプリは [Electron](https://www.electronjs.org/)、[marked](https://marked.js.org/)、[highlight.js](https://highlightjs.org/) で作っています。
 
 ## ライセンス
 
 [MIT](LICENSE)
 
-## お問い合わせ
+---
 
-バグ報告・機能要望は [Issues](https://github.com/toukanno/rainbowmd-pages/issues) からお願いします。
+作った人：[toukanno](https://toukanno.com/)。ほかのアプリとゲームも公開しています。
