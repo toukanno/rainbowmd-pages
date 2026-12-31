@@ -1,6 +1,6 @@
 # rainbowmd.toukanno.com
 
-公開中の紹介ページの原稿。2026-12-27 に Vercel の `landing` プロジェクトへ直接デプロイされたまま git に無かったので、ここに取り込んだ。
+公開中の紹介ページの原稿。Vercel の `landing` プロジェクトへ直接デプロイされていて git に無かったので、2026-12-31 時点の公開版（Web Analytics 入り）をここに取り込んだ。
 `landing/` にある React 版とは別のページ。
 
 - `index.html`: 公開中のファイルそのままに、canonical と共有用のタグだけを足した
